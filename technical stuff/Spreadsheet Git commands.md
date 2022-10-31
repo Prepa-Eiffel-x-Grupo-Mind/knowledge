@@ -1,16 +1,14 @@
-> [!warning]
-> These commands **are not** to execute them sequentially.
-> 
+ > ⚠️ These commands **are not** to execute them sequentially.
 
 ### Configure your user
 
 Before you take the snapshot, you must configure the email and name used by git.
 
 ```bash
-git config --global user.name "<firstname> <lastname>"
+git config --global user.name "firstname lastname"
 ```
 
-You must replace <firstname> and <lastname> to the respective information. Example:
+You must replace firstname and lastname to the respective information. Example:
 
 ```bash
 git config --global user.name "Juan Lopez"
@@ -19,10 +17,10 @@ git config --global user.name "Juan Lopez"
 Then add the email.
 
 ```bash
-git config --global user.email "<email>"
+git config --global user.email "email"
 ```
 
-Replace <email> with your email. Example:
+Replace email with your email. Example:
 
 ```bash
 git config --global user.email "example@domain.com"
@@ -31,7 +29,7 @@ git config --global user.email "example@domain.com"
 ### Download the code
 
 ```bash
-git clone <remote-uri>
+git clone remote-uri
 ```
 
 Example:
@@ -55,7 +53,7 @@ git status -s
 ### Create branches to separate work
 
 ```bash
-git checkout -b <branch-name>
+git checkout -b branch-name
 ```
 
 Example:
@@ -67,7 +65,7 @@ git checkout -b feat/TC-1-website
 ### Switch between branches
 
 ```bash
-git checkout <branch-name>
+git checkout branch-name
 ```
 
 Example:
@@ -79,7 +77,7 @@ git checkout feat/TC-1-website
 ### Add files to take them a snapshot
 
 ```bash
-git add <filename>
+git add filename
 ```
 
 Example:
@@ -91,7 +89,7 @@ git add index.html
 ### Take the snapshot of the changes
 
 ```bash
-git commit -m "<description-of-the-snapshot>"
+git commit -m "description-of-the-snapshot"
 ```
 
 Example:
@@ -105,7 +103,7 @@ git commit -m "Add the index to the website"
 #### Upload branch changes first time
 
 ```bash
-git push -u <remote-name> <branch-name>
+git push -u remote-name branch-name
 ```
 
 Example:
@@ -129,7 +127,7 @@ git pull
 #### Update the branch
 
 ```bash
-git pull <remote-name> <branch-name>
+git pull remote-name branch-name
 ```
 
 Example:
