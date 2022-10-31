@@ -45,15 +45,15 @@ Is the ID of the issue. You can find it in:
 
 ### link of the file
 
-![](issue%20link.png)
+![](attachements/issue%20link.png)
 
 ### in the backlog on the left side of the row
 
-![](backlog%20issue%20id.png)
+![](attachements/backlog%20issue%20id.png)
 
 ### in the left bottom corner of the card
 
-![](sprint%20board%20issue%20id.png)
+![](attachements/sprint%20board%20issue%20id.png)
 
 # Example
 
@@ -67,4 +67,4 @@ feat/TC-5-home-page
 
 If you follow the standard perfectly, you will see something like this appearing in your card.
 
-![](issue%20with%20branch%20created.png)
+![](attachements/issue%20with%20branch%20created.png)
