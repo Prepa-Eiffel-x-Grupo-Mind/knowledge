@@ -1,3 +1,4 @@
 JavaScript is used to make your website **interactive**
 interactiveinteractive
-<iframe width="100%" height="400" src="https://piped.kavin.rocks/embed/DHjqpvDnNGE"></iframe>
+
+[![Watch the video](https://img.youtube.com/vi/DHjqpvDnNGE/0.jpg)](https://www.youtube.com/watch?v=DHjqpvDnNGE)

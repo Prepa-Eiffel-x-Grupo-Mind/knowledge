@@ -1,3 +1,3 @@
 HyperText Markup Language is the **content** of your website
 
-<iframe width="100%" height="400" src="https://piped.kavin.rocks/embed/ok-plXXHlWw"></iframe>
+[![Watch the video](https://img.youtube.com/vi/ok-plXXHlWw/0.jpg)](https://www.youtube.com/watch?v=ok-plXXHlWw)
